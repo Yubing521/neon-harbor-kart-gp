@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Harbor Kart GP</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #12082e;
+    background: radial-gradient(120% 120% at 50% 30%, #2b1055 0%, #12082e 62%, #08041c 100%);
+    overflow: hidden;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap {
+    height: 100%;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas#stage {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    display: block;
+    border-radius: 6px;
+    box-shadow: 0 18px 70px rgba(0, 0, 0, 0.65), 0 0 0 2px rgba(255, 228, 94, 0.25);
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="stage" width="1280" height="720" aria-label="Neon Harbor Kart GP game canvas"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
